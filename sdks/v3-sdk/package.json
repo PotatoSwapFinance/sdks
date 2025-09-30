@@ -1,9 +1,12 @@
 {
-  "name": "@uniswap/v3-sdk",
-  "description": "⚒️ An SDK for building applications on top of Uniswap V3",
-  "repository": "https://github.com/Uniswap/sdks.git",
+  "name": "@potato-swap/v3-sdk",
+  "description": "⚒️ An SDK for building applications on top of PotatoSwap V3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PotatoSwapFinance/sdks.git"
+  },
   "keywords": [
-    "uniswap",
+    "potatoswap",
     "ethereum"
   ],
   "license": "MIT",
@@ -85,5 +88,6 @@
         }
       ]
     ]
-  }
+  },
+  "version": "1.0.0"
 }

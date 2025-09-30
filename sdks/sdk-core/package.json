@@ -1,9 +1,9 @@
 {
-  "name": "@uniswap/sdk-core",
-  "description": "⚒️ An SDK for building applications on top of Uniswap V3",
-  "repository": "https://github.com/Uniswap/sdks.git",
+  "name": "@potato-swap/sdk-core",
+  "description": "⚒️ An SDK for building applications on top of PotatoSwap V3",
+  "repository": "https://github.com/PotatoSwapFinance/sdks.git",
   "keywords": [
-    "uniswap",
+    "potatoswap",
     "ethereum"
   ],
   "license": "MIT",
